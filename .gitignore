@@ -5,3 +5,13 @@
 /subconverter.pid
 /subscribe
 /release
+/ACL4SSR.tar.gz
+/meta-rules-dat.tar.gz
+/subscribe.json
+/upload_secret
+/upload_token
+/deploy_url
+/deploy_config.out
+/config/
+/config.tar.gz
+/config.tar.gz.aes
